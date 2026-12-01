@@ -21,7 +21,7 @@
     "@playwright/test": "1.64.0",
     "addons-linter": "10.14.0",
     "prosemirror-history": "1.5.1",
-    "prosemirror-model": "1.25.12",
+    "prosemirror-model": "1.25.13",
     "prosemirror-state": "1.4.4",
     "prosemirror-view": "1.42.6"
   },
